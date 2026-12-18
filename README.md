@@ -1,4 +1,4 @@
-# Corporate System Maintenance Utility
+Corporate System Maintenance Utility
 
 **Internal IT Operations | Endpoint Maintenance | System Update Management**
 
